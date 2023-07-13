@@ -9,8 +9,6 @@
 | Fractured Fairy Tales: The Frog Prince                          | Windows / Mac |                            | [2](https://www.giantbomb.com/fractured-fairy-tales-the-frog-prince/3030-34316/)      | 1995         |                |                 | Untested        |
 | Disney's Animated Storybook: Winnie the Pooh and the Honey Tree |               | Disney Interactive         |                                                                                       | 1996         | T3.3           |                 | Untested        |
 | Disney's Animated Storybook: The Hunchback of Notre Dame        |               | Disney Interactive         |                                                                                       | 1996         |                |                 | Untested        |
-| Disney's Toy Story Activity Center                              |               | Disney Interactive         |                                                                                       | 1996         |                |                 | Untested        |
-| Disney's Animated Storybook: Toy Story                          |               | Disney Interactive         |                                                                                       | 1996         |                |                 | Untested        |
 | Puzzle Castle                                                   |               |                            |                                                                                       | 1996         |                |                 | Untested        |
 | Jan Pienkowski's Haunted House                                  |               | Phillips Interactive Media | [1](https://www\.thefreelibrary\.com/Media\+Station\+aims\+for\+limelight-a016377429) | 1997         |                |                 | Untested        |
 | Extreme Tactics                                                 |               |                            |                                                                                       | 1997         |                |                 | Untested        |
@@ -24,3 +22,8 @@
 | Tonka Raceway                                                   |               |                            |                                                                                       | 1999         |                |                 | Untested        |
 | Hot Wheels: Custom Car Designer                                 |               |                            |                                                                                       | 2000         |                |                 | Untested        |
 | Stuart Little: Big City Adventures                              |               |                            |                                                                                       | 2002         |                |                 | Untested        |
+
+Due to the very preliminary nature of this project, "supported" only means the extraction succeeds without Python errors on common production images. There may still be issues with the extracted data.
+
+Several online sources claim that various Toy Story titles were created by Media Station, but that doesn't seem to be the case. The data file format is totally different from the format used in other engines, and Media Station is not credited in these titles.
+
