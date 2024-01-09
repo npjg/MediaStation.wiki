@@ -1,1 +1,1 @@
-Welcome to the cxt wiki!
+Welcome to the Media Station wiki!
