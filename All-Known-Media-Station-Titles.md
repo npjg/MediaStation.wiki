@@ -1,3 +1,10 @@
+# Contributing
+To find the engine version, press `Ctrl-V` while the game is running, and you will see a dialog like this:
+<img width="485" alt="Media Station Engine Info Dialog" src="https://github.com/npjg/MediaStation/assets/41761990/f4efe8ed-6776-4900-bcb1-e980b848f2ce">
+
+We're interested in the string like `1.0/US`.
+
+# Master Table
 | Title                                                           | Platforms     | Partner                    | Source                                                                                | Release Year | Engine Version | Languages       | Supported       |
 |-----------------------------------------------------------------|---------------|----------------------------|---------------------------------------------------------------------------------------|--------------|----------------|-----------------|-----------------|
 | Disney's Animated Storybook: The Lion King                      | Windows / Mac | Disney Interactive         | [1](https://www\.thefreelibrary\.com/Media\+Station\+aims\+for\+limelight-a016377429) | 1994         | OG               | German, English | Yes             |
