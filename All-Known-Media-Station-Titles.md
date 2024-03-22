@@ -5,30 +5,34 @@ To find the engine version, press `Ctrl-V` while the game is running, and you wi
 We're interested in the string like `1.0/US`.
 
 # Master Table
-| Title                                                           | Platforms     | Partner                    | Source                                                                                | Release Year | Engine Version | Languages       | Supported       |
-|-----------------------------------------------------------------|---------------|----------------------------|---------------------------------------------------------------------------------------|--------------|----------------|-----------------|-----------------|
-| Disney's Animated Storybook: The Lion King                      | Windows / Mac | Disney Interactive         | [1](https://www\.thefreelibrary\.com/Media\+Station\+aims\+for\+limelight-a016377429) | 1994         | OG               | German, English | Yes             |
-| George Shrinks                                                  | Windows       | HarperCollins         | [1](https://www\.thefreelibrary\.com/Media\+Station\+aims\+for\+limelight-a016377429) | 1994         | OG               |                 | Untested        |
-| If You Give A Mouse A Cookie                                    | Mac           | HarperCollins              | [1](https://www\.thefreelibrary\.com/Media\+Station\+aims\+for\+limelight-a016377429) | 1994         |                |                 | Untested        |
-| Lambchop Loves Music                                            |               | Phillips Interactive Media | [1](https://www\.thefreelibrary\.com/Media\+Station\+aims\+for\+limelight-a016377429) | 1995         |                |                 | Untested        |
-| Haunted Hotel                                                   |               |                            | [1](https://www\.thefreelibrary\.com/Media\+Station\+aims\+for\+limelight-a016377429) | 1995(?)      |                |                 | Untested        |
-| Disney's Animated Storybook: Pocahontas                         |               | Disney Interactive         |                                                                                       | 1995         | T3.1.1               |                 | Untested        |
-| Fractured Fairy Tales: The Frog Prince                          | Windows / Mac |                            | [2](https://www.giantbomb.com/fractured-fairy-tales-the-frog-prince/3030-34316/)      | 1995         |                |                 | Untested        |
-| Disney's Animated Storybook: Winnie the Pooh and the Honey Tree |               | Disney Interactive         |                                                                                       | 1996         | T3.3           |                 | Untested        |
-| Disney's Animated Storybook: The Hunchback of Notre Dame        |               | Disney Interactive         |                                                                                       | 1996         |                |                 | Untested        |
-| Puzzle Castle                                                   |               |                            |                                                                                       | 1996         |                |                 | Untested        |
-| Jan Pienkowski's Haunted House                                  |               | Phillips Interactive Media | [1](https://www\.thefreelibrary\.com/Media\+Station\+aims\+for\+limelight-a016377429) | 1997         |                |                 | Untested        |
-| Extreme Tactics                                                 |               |                            |                                                                                       | 1997         |                |                 | Untested        |
-| Disney's Animated Storybook: Hercules                           |               | Disney Interactive         |                                                                                       | 1997         |                |                 | Untested        |
-| Disney's Animated Storybook: 101 Dalmatians                     |               | Disney Interactive         |                                                                                       | 1997         | T3.5r5         |                 | Untested        |
-| Magic Fairy Tales: Barbie as Rapunzel                           |               |                            |                                                                                       | 1997         |                |                 | Untested        |
-| Tonka Search & Rescue                                           |               |                            |                                                                                       | 1997         | T3.5r5         |                 | Untested        |
-| Tonka Garage                                                    |               |                            |                                                                                       | 1998         | T4.0r8         |                 | Yes ( Direct3D) |
-| D.W. the Picky Eater                                            |               |                            |                                                                                       | 1998         |                |                 | Untested        |
-| Disney presents Ariel's Story Studio                            |               |                            |                                                                                       | 1999         |                |                 | Untested        |
-| Tonka Raceway                                                   |               |                            |                                                                                       | 1999         |                |                 | Untested        |
-| Hot Wheels: Custom Car Designer                                 |               |                            |                                                                                       | 2000         |                |                 | Untested        |
-| Stuart Little: Big City Adventures                              |               |                            |                                                                                       | 2002         |                |                 | Untested        |
+NOTE: The specific Mac platforms are a guess at this point, haven't been fully verified.
+
+| full_name | have_cdrom | publisher | date | platforms | language | engine_version | title_compiler_version | profile_version | source_url |
+|--|--|--|--|--|--|--|--|--|--|
+| George Shrinks Interactive Storybook | ✅ | HarperCollins Interactive | 1994 | Win16 | English |  -  |  -  |  -  | https://www.thefreelibrary.com/Media+Station+aims+for+limelight-a016377429 |
+| If You Give a Mouse a Cookie Interactive Storybook | ❌ | HarperCollins Interactive | 1994 | Win16 | English |  -  |  -  |  -  | https://www.thefreelibrary.com/Media+Station+aims+for+limelight-a016377429 |
+| Disney's Animated Storybook: The Lion King | ✅ | Disney Interactive | 1994 | Win16, Mac68k | English | v1.0/US |  -  |  -  |  -  |
+| Lambchop Loves Music | ❌ | Phillips Interactive Media | 1995 | Win16 | English |  -  |  -  |  -  | https://www.thefreelibrary.com/Media+Station+aims+for+limelight-a016377429 |
+| Haunted Hotel | ❌ |  -  | 1995 | Win16 | English |  -  |  -  |  -  | https://www.thefreelibrary.com/Media+Station+aims+for+limelight-a016377429 |
+| Disney's Animated Storybook: Pocahontas | ✅ | Disney Interactive | 1995 | Win16, Mac68k | English | 1.1.01 |  -  |  -  |  -  |
+| Disney's Animated Storybook: Pocahontas | ✅ | Disney Interactive | 1995 | Win16, Mac68k | German | 1.0/DE | 3.1.1 |  -  |  -  |
+| Fractured Fairy Tales: The Frog Prince | ❌ |  -  | 1995 | Win16 | English |  -  |  -  |  -  | https://www.thefreelibrary.com/Media+Station+aims+for+limelight-a016377429 |
+| Disney's Animated Storybook: Winnie the Pooh and the Honey Tree | ✅ | Disney Interactive | 1996 | Win16, Mac68k | Spanish | 2.0/US | 3.3 |  -  |  -  |
+| Disney's Animated Storybook: The Hunchback of Notre Dame | ✅ | Disney Interactive | 1996 | Win16, Mac68k | Spanish | 1.0/US | 3.5r5 | 3.3 |  -  |
+| Puzzle Castle | ❌ |  -  | 1996 | Win16 | English |  -  |  -  |  -  |  -  |
+| Jan Pienkowski's Haunted House | ❌ | Phillips Interactive | 1996 | Win16 | English |  -  |  -  |  -  | https://www.thefreelibrary.com/Media+Station+aims+for+limelight-a016377429 |
+| Extreme Tactics | ❌ |  -  | 1996 | Win16 | English |  -  |  -  |  -  |  -  |
+| Disney's Animated Storybook: Hercules | ✅ | Disney Interactive | 1997 | Win16, Mac68k | English | 1.0/US | 3.5r5 | 3.4 |  -  |
+| Disney's Animated Storybook: 101 Dalmatians | ✅ | Disney Interactive | 1997 | Win16, Mac68k | English | 1.0/US | 3.5r5 | 3.3 |  -  |
+| Magic Fairy Tales: Barbie as Rapunzel | ❌ | Hasbro Interactive | 1997 |  | English |  -  |  -  |  -  |  -  |
+| Tonka Search & Rescue | ✅ | Hasbro Interactive | 1997 | Win32, MacPPC | English | 1.0/US | 3.5r5 | 3.4 |  -  |
+| Tonka Garage | ✅ | Hasbro Interactive | 1998 | Win32, MacPPC | English | 1.1/US | 4.0r8 | 3.4 |  -  |
+| D.W. the Picky Eater | ✅ | Living Books (?) | 1998 | Win32, MacPPC | English | 1.0/US | 4.0r8 | 3.4 |  -  |
+| Tonka Workshop | ✅ | Hasbro Interactive | 1998 | Win32, MacPPC | English | 1.0/US | 4.0r8 | 3.4 |  -  |
+| Tonka Raceway | ✅ | Hasbro Interactive | 1999 | Win32, MacPPC | English | 1.0/US | 4.0r8 | 3.4 |  -  |
+| Disney presents Ariel's Story Studio | ❌ | Disney Interactive | 1999 | Win32 | English |  -  |  -  |  -  |  -  |
+| Stuart Little: Big City Adventures | ❌ | Hasbro Interactive | 1999 | Win32, MacPPC | English | 1.0/US | 4.0r8 |  -  |  -  |
+| Hot Wheels: Custom Car Designer | ❌ | Hasbro Interactive | 2000 | Win32, MacPPC | English |  -  |  -  |  -  |  -  |
 
 Due to the very preliminary nature of this project, "supported" only means the extraction succeeds without Python errors on common production images. There may still be issues with the extracted data.
 
