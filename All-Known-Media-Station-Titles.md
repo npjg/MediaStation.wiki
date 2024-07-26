@@ -29,7 +29,6 @@ This list is more skimmable than the full table below; it doesn't give informati
 - Tonka Workshop - Hasbro Interactive (1998)
 - Tonka Raceway - Hasbro Interactive (1999)
 - Stuart Little: Big City Adventures - Hasbro Interactive (1999)
-- Hot Wheels: Custom Car Designer - Hasbro Interactive (2000)
 
 # Full Table
 | full_name | have_cdrom | publisher | date | platforms | language | engine_version | title_compiler_version | profile_version |
@@ -118,7 +117,6 @@ This list is more skimmable than the full table below; it doesn't give informati
 | Tonka Workshop | ✅ | Hasbro Interactive | 1998 | Win32, Mac | English | 1.0/US | 4.0r8 | 3.4 |
 | Tonka Raceway | ✅ | Hasbro Interactive | 1999 | Win32, Mac | English | 1.0/US | 4.0r8 | 3.4 |
 | Stuart Little: Big City Adventures | ❌ | Hasbro Interactive | 1999 | Win32, Mac | English | 1.0/US | 4.0r8 |  -  |
-| Hot Wheels: Custom Car Designer | ❌ | Hasbro Interactive | 2000 | Win32, Mac | English |  -  |  -  |  -  |
 
 ## Notes
  - _Stuart Little: Big City Adventures_ has a corrupted CD-ROM image floating around - looks like there was a block read error that caused the block to be replaced with zeroes (TODO: Find the CXT where this happens). This should be handled gracefully by MediaStation asset extractor, but this CD-ROM image is not reliable.
