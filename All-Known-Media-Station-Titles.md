@@ -1,3 +1,5 @@
+This page is populated by data in [tests/known_titles/registry.jsonc](https://github.com/npjg/MediaStation/blob/master/tests/known_titles/registry.jsonc). _Do not edit this page directly._ If you have something to contribute, please create a PR for that file, then the maintainer will update this wiki page.
+
 # Easy List
 This list is more skimmable than the full table below; it doesn't give information on all the localizations and Title Compiler versions and such.
 
