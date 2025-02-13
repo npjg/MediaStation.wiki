@@ -13,13 +13,10 @@ This list is more skimmable than the full table below; it doesn't give informati
 - Jan Pienkowski's Haunted House - Phillips Interactive (1995)
 - Disney's Animated Storybook: The Hunchback of Notre Dame - Disney Interactive (1996)
 - Puzzle Castle - Media Station, Inc. (1996)
-- 2XL: Planet Earth - Tiger Interactive (1996)
-- Media Station Showcase 1995-1996 - Media Station, Inc. (1996)
 - IBM/Crayola Print Factory - IBM (1996)
 - IBM/Crayola Print Factory Holiday Activity Pack - IBM (1996)
 - Extreme Tactics (1996)
 - Disney's Animated Storybook: 101 Dalmatians - Disney Interactive (1996)
-- Rupert's Interactive Adventures - Nelvana (1997)
 - Disney's Animated Storybook: Hercules - Disney Interactive (1997)
 - Magic Fairy Tales: Barbie as Rapunzel - Hasbro Interactive (1997)
 - Tonka Search & Rescue - Hasbro Interactive (1997)
@@ -73,8 +70,6 @@ This list is more skimmable than the full table below; it doesn't give informati
 | Disney's Animated Storybook: The Hunchback of Notre Dame | ✅ | Disney Interactive | 1996 | Win16, Mac | American English | 1.0/US | 3.5r9 | 3.3 |
 | Disney's Animated Storybook: The Hunchback of Notre Dame | ✅ | Disney Interactive | 1996 | Win16, Mac | British English | 1.0/GB | 3.5r11 | 3.3 |
 | Puzzle Castle | ✅ | Media Station, Inc. | 1996 | Win16 | English |  -  |  -  |  -  |
-| 2XL: Planet Earth | ✅ | Tiger Interactive | 1996 | Win16 | English | 1.0 | 3.3 |  -  |
-| Media Station Showcase 1995-1996 | ✅ | Media Station, Inc. | 1996 | Win16 | English | 1.0 |  -  |  -  |
 | IBM/Crayola Print Factory | ✅ | IBM | 1996 | Win16, Mac | English | 1.0/US | 3.5r5 | 3.4 |
 | IBM/Crayola Print Factory Holiday Activity Pack | ✅ | IBM | 1996 | Win16 | English | 1.0/US | 3.6r2 | 3.4 |
 | Jan Pienkowski's Haunted House | ✅ | Phillips Interactive | 1996 | Win16 | European Languages |  -  |  -  |  -  |
@@ -86,7 +81,6 @@ This list is more skimmable than the full table below; it doesn't give informati
 | Disney's Animated Storybook: The Hunchback of Notre Dame | ✅ | Disney Interactive | 1997 | Win16, Mac | French | 1.0/FR | 3.5r11 | 3.3 |
 | Disney's Animated Storybook: The Hunchback of Notre Dame | ✅ | Disney Interactive | 1997 | Win16, Mac | Brazilian Portuguese | 1.0/BR | 3.5r11 | 3.3 |
 | Disney's Animated Storybook: The Hunchback of Notre Dame | ✅ | Disney Interactive | 1997 | Win16, Mac | Neutral Spanish | 1.0/NS | 3.5r11 | 3.3 |
-| Rupert's Interactive Adventures | ✅ | Nelvana | 1997 | Win16 | English | 1.0 | 3.5r5 | 3.4 |
 | Disney's Animated Storybook: Hercules | ✅ | Disney Interactive | 1997 | Win16, Mac | American English | 1.0/US | 3.5r5 | 3.4 |
 | Disney's Animated Storybook: Hercules | ✅ | Disney Interactive | 1997 | Win16, Mac | Polish | 1.0/PO | 3.6r1 | 3.3 |
 | Disney's Animated Storybook: Hercules | ✅ | Disney Interactive | 1997 | Win16, Mac | Brazilian Portuguese | 1.0/BR | 3.6r1 | 3.3 |
@@ -116,7 +110,7 @@ This list is more skimmable than the full table below; it doesn't give informati
 | D.W. the Picky Eater | ✅ | Living Books (?) | 1998 | Win16, Win32, Mac | English | 1.0/US | 4.0r8 | 3.4 |
 | Tonka Workshop | ✅ | Hasbro Interactive | 1998 | Win32, Mac | English | 1.0/US | 4.0r8 | 3.4 |
 | Tonka Raceway | ✅ | Hasbro Interactive | 1999 | Win32, Mac | English | 1.0/US | 4.0r8 | 3.4 |
-| Stuart Little: Big City Adventures | ❌ | Hasbro Interactive | 1999 | Win32, Mac | English | 1.0/US | 4.0r8 |  -  |
+| Stuart Little: Big City Adventures | ✅ | Hasbro Interactive | 1999 | Win32, Mac | English | 1.0/US | 4.0r8 |  -  |
 
 ## Notes
  - _Stuart Little: Big City Adventures_ has a corrupted CD-ROM image floating around - looks like there was a block read error that caused the block to be replaced with zeroes (TODO: Find the CXT where this happens). This should be handled gracefully by MediaStation asset extractor, but this CD-ROM image is not reliable.
